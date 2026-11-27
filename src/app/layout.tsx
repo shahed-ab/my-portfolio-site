@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     "Abu Shahed",
     "Full-Stack Engineer",
     "Next.js Developer",
-    "Dhaka Bangladesh",
+    "Chittagong Bangladesh",
     "TypeScript",
     "AI Agents",
     "Software Engineer",

@@ -1,6 +1,6 @@
 # Abu Shahed — Full-Stack Developer Portfolio
 
-A production-grade, pixel-faithful developer portfolio for **Abu Shahed** (Full-Stack Developer, Dhaka, Bangladesh). Built with Next.js 15 (App Router), TypeScript, Tailwind CSS v4, Framer Motion, next-themes, Lucide React, and Zod.
+A production-grade, pixel-faithful developer portfolio for **Abu Shahed** (Full-Stack Developer, Chittagong, Bangladesh). Built with Next.js 15 (App Router), TypeScript, Tailwind CSS v4, Framer Motion, next-themes, Lucide React, and Zod.
 
 ---
 
@@ -74,7 +74,7 @@ All content across the entire portfolio is centralized and strongly typed in [`/
 | :--- | :--- | :--- |
 | **Hero** | `identity`, `availability`, `stacks` | Name, role, company, tagline, terminal typing prompt, tech chips, availability pill |
 | **Stats** | `stats` | Metric labels, count-up numbers, suffixes, descriptions, accent flags |
-| **About** | `about`, `location`, `collaboration`, `languages` | Engineering philosophy, Dhaka timezone, remote overlap chips, fluency bars with speech samples |
+| **About** | `about`, `location`, `collaboration`, `languages` | Engineering philosophy, Chittagong timezone, remote overlap chips, fluency bars with speech samples |
 | **Projects** | `projects` | Case study titles, 16:9 thumbnails, tags, live URLs, repository links |
 | **Arsenal** | `skills` | Categories, skill items, percentages, display mode (`"percent"` or `"level"`) |
 | **Education** | `education`, `credentials` | Degree, honors, certified credentials |

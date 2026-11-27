@@ -89,10 +89,10 @@ export function About() {
                 </div>
               </div>
 
-              {/* Dynamic Sun/Moon Icon based on Dhaka Hour */}
+              {/* Dynamic Sun/Moon Icon based on Chittagong Hour */}
               <div
                 className="w-9 h-9 rounded-xl border border-[var(--border)] bg-[var(--surface-2)] flex items-center justify-center text-[var(--accent)] shrink-0"
-                title={liveTime.isDaytime ? "Daytime in Dhaka" : "Nighttime in Dhaka"}
+                title={liveTime.isDaytime ? "Daytime in Chittagong" : "Nighttime in Chittagong"}
               >
                 {liveTime.isDaytime ? (
                   <Sun className="w-4 h-4" />

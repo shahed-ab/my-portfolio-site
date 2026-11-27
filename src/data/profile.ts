@@ -7,7 +7,7 @@ export const profileData: ProfileData = {
     role: "Full-Stack Engineer",
     company: "",
     tagline: "Automate work. Build systems. Scale faster.",
-    location: "Dhaka, Bangladesh",
+    location: "Chittagong, Bangladesh",
     timezone: "Asia/Dhaka",
     avatar: "/shahed.jpg",
     verified: true,
@@ -212,7 +212,7 @@ export const profileData: ProfileData = {
   },
 
   location: {
-    city: "Dhaka",
+    city: "Chittagong",
     country: "Bangladesh",
     timeZoneLabel: "GMT +06:00 · Standard Time",
   },
