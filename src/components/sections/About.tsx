@@ -9,6 +9,9 @@ import {
   Code2,
   Sun,
   Moon,
+  Target,
+  Sparkles,
+  Layers,
 } from "lucide-react";
 import { Card } from "@/components/ui/Card";
 import { InnerTile } from "@/components/ui/InnerTile";
@@ -42,18 +45,74 @@ export function About() {
             </div>
 
             {/* Lead paragraph */}
-            <p className="text-base sm:text-lg font-medium text-[var(--text)] leading-relaxed mb-5">
+            <p className="text-base sm:text-lg font-medium text-[var(--text)] leading-relaxed mb-4">
               {about.lead}
             </p>
 
-            {/* Secondary paragraph */}
-            <p className="text-sm text-[var(--text-body)] leading-relaxed mb-8">
-              {about.body}
-            </p>
+            {/* Additional paragraphs */}
+            {about.paragraphs && about.paragraphs.length > 0 ? (
+              about.paragraphs.map((para, idx) => (
+                <p key={idx} className="text-sm text-[var(--text-body)] leading-relaxed mb-4">
+                  {para}
+                </p>
+              ))
+            ) : about.body ? (
+              <p className="text-sm text-[var(--text-body)] leading-relaxed mb-4">
+                {about.body}
+              </p>
+            ) : null}
+
+            {/* Passion and Goals */}
+            {about.passionAndGoals && about.passionAndGoals.length > 0 && (
+              <div className="mt-6 pt-5 border-t border-[var(--border)]">
+                <div className="flex items-center gap-2 mb-3">
+                  <Target className="w-4 h-4 text-[var(--accent)]" />
+                  <MonoLabel>PASSION &amp; GOALS</MonoLabel>
+                </div>
+                <ul className="space-y-2 text-sm text-[var(--text-body)]">
+                  {about.passionAndGoals.map((item, idx) => (
+                    <li key={idx} className="flex items-start gap-2.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent)] mt-2 shrink-0" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {/* Personal Engagement */}
+            {about.personalEngagement && (
+              <div className="mt-6 pt-5 border-t border-[var(--border)]">
+                <div className="flex items-center gap-2 mb-2">
+                  <Sparkles className="w-4 h-4 text-[var(--accent)]" />
+                  <MonoLabel>PERSONAL ENGAGEMENT</MonoLabel>
+                </div>
+                <p className="text-sm text-[var(--text-body)] leading-relaxed">
+                  {about.personalEngagement}
+                </p>
+              </div>
+            )}
+
+            {/* Top Skills */}
+            {about.topSkills && about.topSkills.length > 0 && (
+              <div className="mt-6 pt-5 border-t border-[var(--border)]">
+                <div className="flex items-center gap-2 mb-3">
+                  <Layers className="w-4 h-4 text-[var(--accent)]" />
+                  <MonoLabel>TOP SKILLS</MonoLabel>
+                </div>
+                <div className="flex items-center flex-wrap gap-2">
+                  {about.topSkills.map((skill, idx) => (
+                    <Chip key={idx} className="text-xs py-1 px-3">
+                      {skill}
+                    </Chip>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
 
           {/* Code snippet tile at bottom */}
-          <InnerTile className="p-4 sm:p-5 flex items-start gap-3 border-[var(--border)] bg-[var(--surface-2)]">
+          <InnerTile className="mt-8 p-4 sm:p-5 flex items-start gap-3 border-[var(--border)] bg-[var(--surface-2)]">
             <div className="w-8 h-8 rounded-lg border border-[var(--border)] bg-[var(--surface)] flex items-center justify-center text-[var(--accent)] shrink-0 mt-0.5">
               <Code2 className="w-4 h-4" />
             </div>

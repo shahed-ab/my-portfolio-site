@@ -54,7 +54,11 @@ export interface StatItem {
 
 export interface AboutSection {
   lead: string;
-  body: string;
+  body?: string;
+  paragraphs?: string[];
+  passionAndGoals?: string[];
+  personalEngagement?: string;
+  topSkills?: string[];
   mission: string;
   philosophySpec: string;
 }

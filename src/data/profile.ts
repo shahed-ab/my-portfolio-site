@@ -205,10 +205,27 @@ export const profileData: ProfileData = {
   ],
 
   about: {
-    lead: "I specialize in turning intricate business workflows into resilient, self-healing digital systems. Bridging high-performance modern web frontends with distributed backend microservices, my focus centers on practical scalability, clean modular codebases, and LLM-powered agent automation.",
-    body: "Whether architecting asynchronous message queues, optimizing complex database aggregation runs, or embedding contextual RAG search pipelines into customer-facing applications, I operate with high agency, autonomous problem-solving, and ruthless attention to UX polish.",
-    mission: "Automate the repetitive; empower users to focus on high-leverage execution.",
-    philosophySpec: "spec: autonomous-first",
+    lead: "I build web apps. Frontend, backend, database, auth — the whole thing, mostly with Next.js, TypeScript, Node, and MongoDB. Lately a good chunk of what I build involves AI directly — RAG systems, LLM-powered features, that kind of thing — using Python on that side of things.",
+    body: "I use AI tools heavily in how I work too. Not as a crutch, more like pair programming with something that's fast at the boring parts so I can spend more time on the parts that actually need a brain — architecture, weird edge cases, whether a feature should even exist.",
+    paragraphs: [
+      "I use AI tools heavily in how I work too. Not as a crutch, more like pair programming with something that's fast at the boring parts so I can spend more time on the parts that actually need a brain — architecture, weird edge cases, whether a feature should even exist.",
+      "Right now I'm taking on freelance projects (MVPs, AI integrations, fixing other people's auth nightmares) and also open to full-time roles if the right one comes along. I'm also putting some of what I build on YouTube partly to document the process, partly because explaining something out loud is the fastest way to find out if you actually understand it.",
+    ],
+    passionAndGoals: [
+      "Eager to contribute to open-source projects",
+      "Aiming to build scalable backend systems and polished front-end experiences",
+      "Always learning and improving through hands-on projects",
+    ],
+    personalEngagement:
+      "I enjoy teamwork, problem-solving, and sharing what I learn with the developer community. If you've got something to build, or just want to talk shop, my DMs are open.",
+    topSkills: [
+      "Software as a Service (SaaS)",
+      "Full-Stack Development",
+      "MERN Stack",
+      "Business Development",
+    ],
+    mission: "Aiming to build scalable backend systems and polished front-end experiences.",
+    philosophySpec: "spec: builder-first",
   },
 
   location: {
