@@ -8,6 +8,12 @@ import {
   Database,
   Code2,
   ShieldCheck,
+  Cpu,
+  Building2,
+  TrendingUp,
+  Bot,
+  Sparkles,
+  ArrowUpRight,
 } from "lucide-react";
 import { Card } from "@/components/ui/Card";
 import { InnerTile } from "@/components/ui/InnerTile";
@@ -17,10 +23,15 @@ import { Pill } from "@/components/ui/Pill";
 import { profileData } from "@/data/profile";
 import { cn } from "@/lib/utils";
 
-const credentialIconMap = {
+const credentialIconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   aws: ShieldCheck,
   mongodb: Database,
   meta: Code2,
+  cpu: Cpu,
+  building: Building2,
+  chart: TrendingUp,
+  bot: Bot,
+  sparkles: Sparkles,
   cert: Award,
 };
 
@@ -110,19 +121,29 @@ export function Education() {
                 {credentials.map((cred) => {
                   const Icon = credentialIconMap[cred.icon] || Award;
 
-                  return (
+                  const tileContent = (
                     <InnerTile
-                      key={cred.id}
-                      className="p-3.5 sm:p-4 flex items-center justify-between gap-3 hover:border-[var(--accent-border)] transition-colors"
+                      className={cn(
+                        "p-3.5 sm:p-4 flex items-center justify-between gap-3 hover:border-[var(--accent-border)] transition-all",
+                        cred.url && "group cursor-pointer hover:bg-[var(--surface-2)]"
+                      )}
                     >
                       <div className="flex items-center gap-3 min-w-0">
-                        <div className="w-9 h-9 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] flex items-center justify-center text-[var(--accent)] shrink-0">
+                        <div className="w-9 h-9 rounded-lg border border-[var(--accent-border)] bg-[var(--accent-tint)] flex items-center justify-center text-[var(--accent)] shrink-0 group-hover:scale-105 transition-transform">
                           <Icon className="w-4 h-4" />
                         </div>
                         <div className="min-w-0 truncate">
-                          <h4 className="text-xs sm:text-sm font-bold text-[var(--text)] truncate">
-                            {cred.title}
-                          </h4>
+                          <div className="flex items-center gap-1.5">
+                            <h4
+                              className="text-xs sm:text-sm font-bold text-[var(--text)] group-hover:text-[var(--accent)] transition-colors truncate"
+                              title={cred.title}
+                            >
+                              {cred.title}
+                            </h4>
+                            {cred.url && (
+                              <ArrowUpRight className="w-3.5 h-3.5 text-[var(--text-muted)] group-hover:text-[var(--accent)] shrink-0 transition-colors" />
+                            )}
+                          </div>
                           <p className="text-[11px] text-[var(--text-muted)] truncate">
                             {cred.issuer}
                           </p>
@@ -133,6 +154,20 @@ export function Education() {
                         {cred.status}
                       </Pill>
                     </InnerTile>
+                  );
+
+                  return cred.url ? (
+                    <a
+                      key={cred.id}
+                      href={cred.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block focus:outline-none"
+                    >
+                      {tileContent}
+                    </a>
+                  ) : (
+                    <div key={cred.id}>{tileContent}</div>
                   );
                 })}
               </div>

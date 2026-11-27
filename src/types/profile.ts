@@ -132,7 +132,9 @@ export interface CredentialItem {
   title: string;
   issuer: string;
   status: string;
-  icon: "aws" | "mongodb" | "meta" | "cert";
+  icon: string;
+  url?: string;
+  issueDate?: string;
 }
 
 export interface SocialItem {
