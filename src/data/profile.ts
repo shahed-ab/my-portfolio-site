@@ -302,6 +302,28 @@ export const profileData: ProfileData = {
 
   moreProjects: [
     {
+      id: "fixmate",
+      title: "FixMate",
+      badge: "On-Demand Platform",
+      description:
+        "On-demand device & home appliance repair booking platform. Book verified technicians, track every repair step live, and pay only after the job is done.",
+      tags: [
+        "Next.js (App Router)",
+        "React",
+        "Tailwind CSS",
+        "Better Auth",
+        "Express.js",
+        "MongoDB",
+        "Stripe Checkout",
+        "ImgBB API",
+      ],
+      image: "/projects/fixmate.png",
+      liveUrl: "https://fixmate-client-ujyn.vercel.app/",
+      liveLabel: "Live Demo",
+      sourceUrl: "https://github.com/shahed-ab/fixmate-client",
+      sourceLabel: "Source Code",
+    },
+    {
       id: "bangla-news-24",
       title: "Bangla News 24 (বাংলা নিউজ ২৪)",
       description: "A modern, visually polished Bengali online news platform.",
