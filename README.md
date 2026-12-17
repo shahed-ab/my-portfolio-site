@@ -56,7 +56,7 @@ Create a `.env.local` file in the root directory:
 RESEND_API_KEY=re_your_api_key_here
 
 # Recipient email where contact inquiries are sent
-CONTACT_TO_EMAIL=abushahedpov@gmail.com
+CONTACT_TO_EMAIL=abushahedwork@gmail.com
 
 # Git commit hash (automatically supplied by Vercel in CI)
 NEXT_PUBLIC_COMMIT=

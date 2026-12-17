@@ -40,7 +40,7 @@ export async function POST(req: NextRequest) {
 
     // 4. Resend Email Dispatch
     const resendApiKey = process.env.RESEND_API_KEY;
-    const recipientEmail = process.env.CONTACT_TO_EMAIL || "abushahedpov@gmail.com";
+    const recipientEmail = process.env.CONTACT_TO_EMAIL || "abushahedwork@gmail.com";
 
     if (resendApiKey) {
       const resend = new Resend(resendApiKey);

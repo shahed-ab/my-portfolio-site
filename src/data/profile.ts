@@ -179,8 +179,8 @@ export const profileData: ProfileData = {
     },
     {
       label: "EXPERIENCE",
-      value: "4+",
-      numValue: 4,
+      value: "2+",
+      numValue: 2,
       suffix: "+",
       description: "Full-lifecycle software engineering",
       icon: "code",
@@ -515,13 +515,13 @@ export const profileData: ProfileData = {
     {
       platform: "Twitter",
       label: "Twitter / X",
-      url: "https://x.com/example",
+      url: "https://x.com/abshaheddev",
       icon: "x",
     },
   ],
 
   contact: {
-    email: "abushahedpov@gmail.com",
+    email: "abushahedwork@gmail.com",
     responseTime: "Average response window: < 2 hours",
     pgp: "PGP: 4A98 F1F2 83BC 1D7E", // Optional PGP
     footerTagline: "Designed for high-frequency execution",
