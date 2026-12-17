@@ -27,17 +27,17 @@ export function Preloader({ totalBars = 38, onComplete }: PreloaderProps) {
       let delay = 35;
 
       if (current < 25) {
-        increment = Math.floor(Math.random() * 3) + 2; // +2% to +4%
-        delay = 30 + Math.random() * 25;
+        increment = Math.floor(Math.random() * 4) + 3; // +3% to +6%
+        delay = 18 + Math.random() * 14;
       } else if (current < 60) {
-        increment = Math.floor(Math.random() * 4) + 2; // +2% to +5%
-        delay = 35 + Math.random() * 30;
+        increment = Math.floor(Math.random() * 5) + 3; // +3% to +7%
+        delay = 20 + Math.random() * 16;
       } else if (current < 85) {
-        increment = Math.floor(Math.random() * 4) + 1; // +1% to +4%
-        delay = 40 + Math.random() * 30;
+        increment = Math.floor(Math.random() * 4) + 3; // +3% to +6%
+        delay = 22 + Math.random() * 18;
       } else if (current < 99) {
-        increment = Math.floor(Math.random() * 3) + 1; // +1% to +3%
-        delay = 45 + Math.random() * 35;
+        increment = Math.floor(Math.random() * 3) + 2; // +2% to +4%
+        delay = 25 + Math.random() * 18;
       } else {
         increment = 100 - current;
       }
@@ -54,13 +54,13 @@ export function Preloader({ totalBars = 38, onComplete }: PreloaderProps) {
           document.body.style.overflow = originalOverflow;
           onComplete?.();
           // Remove from DOM after exit animation finishes
-          setTimeout(() => setShouldRender(false), 600);
-        }, 320);
+          setTimeout(() => setShouldRender(false), 400);
+        }, 180);
       }
     };
 
     // Kick off animation after brief initial frame
-    timer = setTimeout(step, 100);
+    timer = setTimeout(step, 40);
 
     return () => {
       clearTimeout(timer);
@@ -90,7 +90,7 @@ export function Preloader({ totalBars = 38, onComplete }: PreloaderProps) {
           initial={{ opacity: 1 }}
           exit={{
             opacity: 0,
-            transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] },
+            transition: { duration: 0.35, ease: [0.22, 1, 0.36, 1] },
           }}
           className="fixed inset-0 z-[99999] flex items-center justify-center bg-black select-none cursor-default"
           onClick={handleSkip}
@@ -106,9 +106,9 @@ export function Preloader({ totalBars = 38, onComplete }: PreloaderProps) {
               scale: 0.95,
               opacity: 0,
               filter: "blur(6px)",
-              transition: { duration: 0.4, ease: [0.4, 0, 0.2, 1] },
+              transition: { duration: 0.25, ease: [0.4, 0, 0.2, 1] },
             }}
-            transition={{ duration: 0.35, ease: "easeOut" }}
+            transition={{ duration: 0.2, ease: "easeOut" }}
             className="w-[90%] max-w-[340px] sm:max-w-[360px] rounded-2xl bg-[#0c0d10] border border-[#34d399]/25 px-6 py-5 shadow-[0_0_50px_rgba(0,0,0,0.95),0_0_30px_rgba(52,211,153,0.06)]"
             onClick={(e) => e.stopPropagation()}
           >
